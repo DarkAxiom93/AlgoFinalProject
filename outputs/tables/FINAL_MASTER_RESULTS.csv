@@ -1,0 +1,20 @@
+Metric,Value
+Research images,2000.0
+Positive images,1000.0
+Negative images,1000.0
+Training images,1600.0
+Test images,400.0
+Final features,36.0
+CV ROC-AUC,0.876328125
+Test Accuracy,0.78
+Test Balanced Accuracy,0.78
+Test Precision,0.8010752688172043
+Test Sensitivity,0.745
+Test Specificity,0.815
+Test F1,0.772020725388601
+Test ROC-AUC,0.8796
+Test PR-AUC,0.8833760970697094
+True Negatives,163.0
+False Positives,37.0
+False Negatives,51.0
+True Positives,149.0

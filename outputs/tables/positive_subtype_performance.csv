@@ -1,0 +1,4 @@
+positive_subtype,total_images,correctly_detected,mean_probability,sensitivity
+Both,39,28,0.6688803665666953,0.717948717948718
+Consolidation only,9,8,0.6412132450856737,0.8888888888888888
+Lung Opacity only,152,109,0.6482591735879629,0.7171052631578947

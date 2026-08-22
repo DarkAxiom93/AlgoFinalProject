@@ -1,0 +1,10 @@
+Stage,Algorithm,Purpose
+Preprocessing,CLAHE,Improve local contrast
+Edge Analysis,Sobel,Measure image gradients
+Edge Analysis,Laplacian,Detect rapid intensity changes
+Edge Analysis,Canny,Detect strong edges
+Symmetry,Left-Right Symmetry,Measure left-right differences
+Texture,GLCM,Measure gray-level texture relationships
+Texture,LBP,Describe local texture patterns
+Dimensionality Reduction,PCA,Reduce correlated feature dimensions
+Classification,Logistic Regression,Binary Positive/Negative classification

@@ -1,0 +1,10 @@
+Item,Value
+Original Train Images,15000
+Research Positive Candidates,1378
+Research Negative Candidates,10606
+Final Positive Sample,1000
+Final Negative Sample,1000
+Final Research Dataset,2000
+Training Set,1600
+Test Set,400
+Engineered Features,28
