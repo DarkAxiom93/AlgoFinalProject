@@ -1,0 +1,17 @@
+name: algofinal
+channels:
+  - conda-forge
+dependencies:
+  - ipykernel
+  - jupyterlab
+  - matplotlib
+  - numpy[version='<2']
+  - opencv
+  - pandas
+  - pillow
+  - python=3.12
+  - scikit-image
+  - scikit-learn
+  - scipy
+  - tqdm
+prefix: C:\Users\yaros\Miniforge3\envs\algofinal
