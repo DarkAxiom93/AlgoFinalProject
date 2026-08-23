@@ -14,4 +14,4 @@ dependencies:
   - scikit-learn
   - scipy
   - tqdm
-prefix: C:\Users\yaros\Miniforge3\envs\algofinal
+
